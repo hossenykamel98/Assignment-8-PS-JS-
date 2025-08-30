@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- يتم ربط ملف ال bootstrab قبل ملف ال css علشان يعمل overright عليها اخر حاجة هيا الي بتتنفذ -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <!-- <button class="btn btn-danger" >hamada</button> -->
+    <div class="vh-100 d-flex justify-content-center align-items-center flex-column">
+      <div class="form-floating mb-3 w-50">
+        <input
+          type="text"
+          class="form-control"
+          id="number1"
+          placeholder="name@example.com"
+        />
+        <label for="number1">Enter first Number</label>
+      </div>
+      <select class="form-select my-4 w-50" id="operation" aria-label="Default select example">
+        <option selected>choose your option</option>
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select>
+      <div class="form-floating mb-3 w-50">
+        <input
+          type="text"
+          class="form-control"
+          id="number2"
+          placeholder="name@example.com"
+        />
+        <label for="number2">Enter Second Number</label>
+      </div>
+      <button class="btn btn-outline-success "onclick="getUserNumbers()" id="calc">calc</button>
+      <div class="bg-info py-2 text-center text-white w-25 my-3 rounded-4 d-none" id="result">55555</div>
+    </div>
+    <!-- <button type="button" onclick="window.alert('hello')"> click me </button> -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
